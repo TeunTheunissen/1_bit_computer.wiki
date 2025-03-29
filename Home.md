@@ -1,6 +1,6 @@
 Welcome to the 1_bit_computer wiki!
 
-Found the computer on the ... under dust and the wires biten through by the mice.
+Found the computer on the attic under dust and the wires biten through by the mice.
 Restored it from my old minimal sloppy documentation, just to experience where it all started.
 
 The result is a working 1 bit computer:
