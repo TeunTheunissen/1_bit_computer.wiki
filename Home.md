@@ -7,5 +7,4 @@ The result is a working 1 bit computer:
  ![The final result](https://github.com/TeunTheunissen/1_bit_computer/blob/master/photos%20final%20state/IMG_20250329_120153707.jpg)
 
 it can'd do much but it can say "Hello World" in a 1 bit way:
-
-![Hello World](https://github.com/TeunTheunissen/1_bit_computer/blob/master/Hello%20World/HelloWorld_HD.mp4)
+[Hello World](https://github.com/TeunTheunissen/1_bit_computer/blob/master/Hello%20World/HelloWorld_HD.mp4)
