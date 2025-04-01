@@ -9,3 +9,6 @@ The IO memory consist of two flipflops, FF1 and FF2, one that can hold the value
 between an IO port and FF1. The value of FF2 can be transferred to any of the output ports.
 
 ![Overall system plan](https://github.com/TeunTheunissen/1_bit_computer/blob/master/documentatie/img20250330_11560880.jpg)
+
+## Program memory
+![Program memory](https://github.com/TeunTheunissen/1_bit_computer/blob/master/documentatie/img20250330_11570951.jpg)
