@@ -12,3 +12,8 @@ between an IO port and FF1. The value of FF2 can be transferred to any of the ou
 
 ## Program memory
 ![Program memory](https://github.com/TeunTheunissen/1_bit_computer/blob/master/documentatie/img20250330_11570951.jpg)
+
+
+## The IO ports and logic circuit
+![IO ports and logic circuits](https://github.com/TeunTheunissen/1_bit_computer/blob/master/documentatie/img20250330_12103621.jpg)
+
