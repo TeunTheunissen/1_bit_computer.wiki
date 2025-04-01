@@ -14,12 +14,12 @@ The data is 8 bits wide so the values are between 0 and 255
 Lights up all the segments of the display.
 
 ## Digital output, 8 bit
-There are 8 leds for the 8 individual output lines.
-The led is on when the output is high
+There are 8 leds for the 8 individual output lines.   
+The led is on when the output is high  
 
 ## Digital input, 8bit
-There are 8 switches for the 8 individual input lines
-The 8 leds indicate the input state the led is on when the input is high
+There are 8 switches for the 8 individual input lines  
+The 8 leds indicate the input state the led is on when the input is high  
 
 ## 5V Power supply
 around 800mA is neccesary to feed the beast
