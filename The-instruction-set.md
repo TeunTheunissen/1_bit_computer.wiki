@@ -1,4 +1,5 @@
-# The instruction set:
+The MSB nible contains the operation code and the LSB nibble contains the refrence to the port or function
+
 ![Instruction set page 1](https://github.com/TeunTheunissen/1_bit_computer/blob/master/documentatie/img20250330_11524553.jpg)
 
 
